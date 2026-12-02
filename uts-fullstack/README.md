@@ -3,7 +3,7 @@
 Aplikasi web full-stack sederhana untuk mengelola data buku dengan operasi CRUD.
 
 **Nama:** Rimawati
-**NIM:** 24051184
+**NIM:** 240511184
 
 ## Teknologi
 
