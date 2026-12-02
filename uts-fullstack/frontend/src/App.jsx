@@ -43,6 +43,7 @@ function App() {
     if (!window.confirm("Yakin ingin menghapus buku ini?")) return;
     try {
       await api.delete(`/${id}`);
+      if (editingBook && editingBook._id === id) setEditingBook(null);
       fetchBooks();
     } catch (err) {
       setError("Gagal menghapus data.");
